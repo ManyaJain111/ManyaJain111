@@ -1,12 +1,12 @@
-![Live status](assets/status-20261128-2323.svg)
+![Live status](assets/status-20261129-0440.svg)
 
 <!--
 ```json
 {
-  "status": "Using Quick Attack on a deadline",
+  "status": "Snorlax is blocking the path",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "20°C",
+    "temperature": "18°C",
     "condition": "Clear "
   },
   "github": {
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-11-28 23:23 IST"
+  "updated": "2026-11-29 04:40 IST"
 }
 ```
 -->
