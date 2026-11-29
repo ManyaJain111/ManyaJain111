@@ -1,13 +1,13 @@
-![Live status](assets/status-20261129-2019.svg)
+![Live status](assets/status-20261130-0354.svg)
 
 <!--
 ```json
 {
-  "status": "Using Quick Attack on a deadline",
+  "status": "Snorlax is blocking the path",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "20°C",
-    "condition": "Cloudy "
+    "temperature": "17°C",
+    "condition": "Smoky haze"
   },
   "github": {
     "top_languages": [
@@ -17,10 +17,10 @@
       "TeX",
       "C++"
     ],
-    "latest_active_repo": "CircuitVerse",
-    "last_commit": "2026-11-26T13:54:37Z",
-    "last_commit_message": "Merge branch 'master' into freeze-submission-on-close-8032",
-    "current_streak": 1,
+    "latest_active_repo": "PictoPy",
+    "last_commit": "2026-11-29T10:56:18Z",
+    "last_commit_message": "fix: make networkMode 'always' the app-wide default",
+    "current_streak": 0,
     "longest_streak": 12,
     "commits_last_7_days": 3,
     "open_issues": 20,
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-11-29 20:19 IST"
+  "updated": "2026-11-30 03:54 IST"
 }
 ```
 -->
