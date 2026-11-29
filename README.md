@@ -1,13 +1,13 @@
-![Live status](assets/status-20261129-1022.svg)
+![Live status](assets/status-20261129-2019.svg)
 
 <!--
 ```json
 {
-  "status": "Pikachu used Thunderbolt on the backlog",
+  "status": "Using Quick Attack on a deadline",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "23°C",
-    "condition": "Partly Cloudy "
+    "temperature": "20°C",
+    "condition": "Cloudy "
   },
   "github": {
     "top_languages": [
@@ -20,11 +20,11 @@
     "latest_active_repo": "CircuitVerse",
     "last_commit": "2026-11-26T13:54:37Z",
     "last_commit_message": "Merge branch 'master' into freeze-submission-on-close-8032",
-    "current_streak": 0,
+    "current_streak": 1,
     "longest_streak": 12,
-    "commits_last_7_days": 2,
-    "open_issues": 21,
-    "open_prs": 17,
+    "commits_last_7_days": 3,
+    "open_issues": 20,
+    "open_prs": 16,
     "total_repos": 24,
     "total_stars": 13,
     "most_starred_repo": {
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-11-29 10:22 IST"
+  "updated": "2026-11-29 20:19 IST"
 }
 ```
 -->
