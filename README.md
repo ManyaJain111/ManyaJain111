@@ -1,4 +1,4 @@
-![Live status](assets/status-20261201-1344.svg)
+![Live status](assets/status-20261202-1257.svg)
 
 <!--
 ```json
@@ -17,10 +17,10 @@
       "TeX",
       "C++"
     ],
-    "latest_active_repo": "PictoPy",
-    "last_commit": "2026-11-29T10:56:18Z",
-    "last_commit_message": "fix: make networkMode 'always' the app-wide default",
-    "current_streak": 3,
+    "latest_active_repo": "CircuitVerse",
+    "last_commit": "2026-12-01T07:04:19Z",
+    "last_commit_message": "Merge branch 'master' into fix-admin-email-leak",
+    "current_streak": 0,
     "longest_streak": 12,
     "commits_last_7_days": 2,
     "open_issues": 20,
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-01 13:44 IST"
+  "updated": "2026-12-02 12:57 IST"
 }
 ```
 -->

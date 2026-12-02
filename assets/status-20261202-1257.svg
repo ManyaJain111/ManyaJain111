@@ -65,8 +65,8 @@
 <text x="88" y="334" class="lcd">HABITAT  Hyderabad · 27°C · Overcast </text>
 <line x1="88" y1="350" x2="512" y2="350" stroke="#13261a" stroke-width="1" stroke-dasharray="4 4" opacity=".5"/>
 <text x="88" y="374" class="lcd-k">LAST SEEN  ·  1D AGO</text>
-<text x="88" y="402" class="repo">PictoPy</text>
-<text x="88" y="424" class="msg">“fix: make networkMode &#x27;always&#x27; the app-wide</text><text x="88" y="443" class="msg">default”</text>
+<text x="88" y="402" class="repo">CircuitVerse</text>
+<text x="88" y="424" class="msg">“Merge branch &#x27;master&#x27; into fix-admin-email-leak”</text>
 </g>
 <circle class="power" cx="84" cy="494" r="10" fill="#c8323f" stroke="#1c2333" stroke-width="2"/>
 <g stroke="#1c2333" stroke-width="3" stroke-linecap="round">
@@ -85,6 +85,6 @@
 
 <text x="40" y="556" class="foot-k">MOVES</text>
 <rect x="124" y="538" width="154" height="26" rx="13" fill="#f5922f" stroke="#1c2333" stroke-width="2"/><text x="201" y="556" class="chip" text-anchor="middle" style="fill:#1c2333">Jupyter Notebook</text><rect x="288" y="538" width="74" height="26" rx="13" fill="#3572a5" stroke="#1c2333" stroke-width="2"/><text x="325" y="556" class="chip" text-anchor="middle" style="fill:#fff">Python</text><rect x="372" y="538" width="58" height="26" rx="13" fill="#e34c26" stroke="#1c2333" stroke-width="2"/><text x="401" y="556" class="chip" text-anchor="middle" style="fill:#fff">HTML</text><rect x="440" y="538" width="50" height="26" rx="13" fill="#ffc727" stroke="#1c2333" stroke-width="2"/><text x="465" y="556" class="chip" text-anchor="middle" style="fill:#1c2333">TeX</text><rect x="500" y="538" width="50" height="26" rx="13" fill="#7b3fb3" stroke="#1c2333" stroke-width="2"/><text x="525" y="556" class="chip" text-anchor="middle" style="fill:#fff">C++</text>
-<text x="920" y="556" class="foot" text-anchor="end">updated 2026-12-01 13:44 IST</text>
+<text x="920" y="556" class="foot" text-anchor="end">updated 2026-12-02 12:57 IST</text>
 
 </svg>
