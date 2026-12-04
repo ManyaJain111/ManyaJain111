@@ -1,13 +1,13 @@
-![Live status](assets/status-20261203-1510.svg)
+![Live status](assets/status-20261204-1233.svg)
 
 <!--
 ```json
 {
-  "status": "A wild bug appeared!",
+  "status": "Healing up at the Pokémon Center",
   "weather": {
     "location": "Hyderabad",
     "temperature": "28°C",
-    "condition": "Patchy rain nearby"
+    "condition": "Cloudy "
   },
   "github": {
     "top_languages": [
@@ -22,7 +22,7 @@
     "last_commit_message": "Merge branch 'master' into fix-admin-email-leak",
     "current_streak": 0,
     "longest_streak": 12,
-    "commits_last_7_days": 2,
+    "commits_last_7_days": 1,
     "open_issues": 20,
     "open_prs": 18,
     "total_repos": 24,
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-03 15:10 IST"
+  "updated": "2026-12-04 12:33 IST"
 }
 ```
 -->
