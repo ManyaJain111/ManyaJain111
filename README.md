@@ -1,13 +1,13 @@
-![Live status](assets/status-20261206-2355.svg)
+![Live status](assets/status-20261207-0709.svg)
 
 <!--
 ```json
 {
-  "status": "Using Quick Attack on a deadline",
+  "status": "Training at the gym for the next badge",
   "weather": {
     "location": "Hyderabad",
     "temperature": "20°C",
-    "condition": "Partly Cloudy "
+    "condition": "Smoky haze"
   },
   "github": {
     "top_languages": [
@@ -22,7 +22,7 @@
     "last_commit_message": "Merge branch 'master' into fix-admin-email-leak",
     "current_streak": 0,
     "longest_streak": 12,
-    "commits_last_7_days": 1,
+    "commits_last_7_days": 0,
     "open_issues": 20,
     "open_prs": 18,
     "total_repos": 24,
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-06 23:55 IST"
+  "updated": "2026-12-07 07:09 IST"
 }
 ```
 -->
