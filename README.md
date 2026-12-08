@@ -1,13 +1,13 @@
-![Live status](assets/status-20261208-0631.svg)
+![Live status](assets/status-20261208-1809.svg)
 
 <!--
 ```json
 {
-  "status": "Training at the gym for the next badge",
+  "status": "A wild bug appeared!",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "18°C",
-    "condition": "Smoky haze"
+    "temperature": "30°C",
+    "condition": "Cloudy "
   },
   "github": {
     "top_languages": [
@@ -17,22 +17,22 @@
       "TeX",
       "C++"
     ],
-    "latest_active_repo": "CircuitVerse",
-    "last_commit": "2026-12-01T07:04:19Z",
-    "last_commit_message": "Merge branch 'master' into fix-admin-email-leak",
-    "current_streak": 0,
+    "latest_active_repo": "sae-gated-rag",
+    "last_commit": "2026-12-08T10:14:13Z",
+    "last_commit_message": null,
+    "current_streak": 1,
     "longest_streak": 12,
-    "commits_last_7_days": 0,
+    "commits_last_7_days": 1,
     "open_issues": 20,
     "open_prs": 18,
-    "total_repos": 24,
+    "total_repos": 25,
     "total_stars": 13,
     "most_starred_repo": {
       "name": "ml-chips",
       "stars": 1
     }
   },
-  "updated": "2026-12-08 06:31 IST"
+  "updated": "2026-12-08 18:09 IST"
 }
 ```
 -->
