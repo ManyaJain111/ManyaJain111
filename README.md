@@ -1,13 +1,13 @@
-![Live status](assets/status-20261209-1930.svg)
+![Live status](assets/status-20261210-1025.svg)
 
 <!--
 ```json
 {
-  "status": "A wild bug appeared!",
+  "status": "Pikachu used Thunderbolt on the backlog",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "23°C",
-    "condition": "Smoky haze"
+    "temperature": "28°C",
+    "condition": "Sunny"
   },
   "github": {
     "top_languages": [
@@ -24,7 +24,7 @@
     "longest_streak": 12,
     "commits_last_7_days": 1,
     "open_issues": 20,
-    "open_prs": 18,
+    "open_prs": 17,
     "total_repos": 25,
     "total_stars": 13,
     "most_starred_repo": {
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-09 19:30 IST"
+  "updated": "2026-12-10 10:25 IST"
 }
 ```
 -->
