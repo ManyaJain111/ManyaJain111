@@ -1,13 +1,13 @@
-![Live status](assets/status-20261210-1025.svg)
+![Live status](assets/status-20261211-0312.svg)
 
 <!--
 ```json
 {
-  "status": "Pikachu used Thunderbolt on the backlog",
+  "status": "Snorlax is blocking the path",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "28°C",
-    "condition": "Sunny"
+    "temperature": "19°C",
+    "condition": "Clear "
   },
   "github": {
     "top_languages": [
@@ -17,9 +17,9 @@
       "TeX",
       "C++"
     ],
-    "latest_active_repo": "sae-gated-rag",
-    "last_commit": "2026-12-08T10:14:13Z",
-    "last_commit_message": null,
+    "latest_active_repo": "cv-frontend-vue",
+    "last_commit": "2026-12-10T20:23:05Z",
+    "last_commit_message": "Merge branch 'main' into fix-testbench-creator-defaults",
     "current_streak": 0,
     "longest_streak": 12,
     "commits_last_7_days": 1,
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-10 10:25 IST"
+  "updated": "2026-12-11 03:12 IST"
 }
 ```
 -->
