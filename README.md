@@ -1,13 +1,13 @@
-![Live status](assets/status-20261211-0312.svg)
+![Live status](assets/status-20261211-1647.svg)
 
 <!--
 ```json
 {
-  "status": "Snorlax is blocking the path",
+  "status": "A wild bug appeared!",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "19°C",
-    "condition": "Clear "
+    "temperature": "29°C",
+    "condition": "Sunny"
   },
   "github": {
     "top_languages": [
@@ -17,14 +17,14 @@
       "TeX",
       "C++"
     ],
-    "latest_active_repo": "cv-frontend-vue",
-    "last_commit": "2026-12-10T20:23:05Z",
-    "last_commit_message": "Merge branch 'main' into fix-testbench-creator-defaults",
-    "current_streak": 0,
+    "latest_active_repo": "PictoPy",
+    "last_commit": "2026-12-09T17:41:03Z",
+    "last_commit_message": "fix: sync generated OpenAPI schema and lockfiles with dev",
+    "current_streak": 1,
     "longest_streak": 12,
     "commits_last_7_days": 1,
-    "open_issues": 20,
-    "open_prs": 17,
+    "open_issues": 21,
+    "open_prs": 18,
     "total_repos": 25,
     "total_stars": 13,
     "most_starred_repo": {
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-11 03:12 IST"
+  "updated": "2026-12-11 16:47 IST"
 }
 ```
 -->
