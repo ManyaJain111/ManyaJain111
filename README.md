@@ -1,12 +1,12 @@
-![Live status](assets/status-20261211-1647.svg)
+![Live status](assets/status-20261212-1023.svg)
 
 <!--
 ```json
 {
-  "status": "A wild bug appeared!",
+  "status": "Pikachu used Thunderbolt on the backlog",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "29°C",
+    "temperature": "26°C",
     "condition": "Sunny"
   },
   "github": {
@@ -17,22 +17,22 @@
       "TeX",
       "C++"
     ],
-    "latest_active_repo": "PictoPy",
-    "last_commit": "2026-12-09T17:41:03Z",
-    "last_commit_message": "fix: sync generated OpenAPI schema and lockfiles with dev",
-    "current_streak": 1,
+    "latest_active_repo": "vpnfromscratch",
+    "last_commit": "2026-12-11T16:51:59Z",
+    "last_commit_message": "Delete DESIGN.md",
+    "current_streak": 0,
     "longest_streak": 12,
-    "commits_last_7_days": 1,
+    "commits_last_7_days": 2,
     "open_issues": 21,
     "open_prs": 18,
     "total_repos": 25,
     "total_stars": 13,
     "most_starred_repo": {
-      "name": "ml-chips",
+      "name": "vpnfromscratch",
       "stars": 1
     }
   },
-  "updated": "2026-12-11 16:47 IST"
+  "updated": "2026-12-12 10:23 IST"
 }
 ```
 -->
