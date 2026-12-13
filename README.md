@@ -1,13 +1,13 @@
-![Live status](assets/status-20261213-0252.svg)
+![Live status](assets/status-20261213-1453.svg)
 
 <!--
 ```json
 {
-  "status": "Snorlax is blocking the path",
+  "status": "Healing up at the Pokémon Center",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "20°C",
-    "condition": "Smoky haze"
+    "temperature": "31°C",
+    "condition": "Sunny"
   },
   "github": {
     "top_languages": [
@@ -17,14 +17,14 @@
       "TeX",
       "C++"
     ],
-    "latest_active_repo": "vpnfromscratch",
-    "last_commit": "2026-12-11T16:51:59Z",
-    "last_commit_message": "Delete DESIGN.md",
-    "current_streak": 0,
+    "latest_active_repo": "PictoPy",
+    "last_commit": "2026-12-11T08:06:32Z",
+    "last_commit_message": "fix: block repeat password checks and test locked-album sharing",
+    "current_streak": 1,
     "longest_streak": 12,
     "commits_last_7_days": 2,
     "open_issues": 21,
-    "open_prs": 18,
+    "open_prs": 19,
     "total_repos": 25,
     "total_stars": 13,
     "most_starred_repo": {
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-13 02:52 IST"
+  "updated": "2026-12-13 14:53 IST"
 }
 ```
 -->
