@@ -1,12 +1,12 @@
-![Live status](assets/status-20261214-0700.svg)
+![Live status](assets/status-20261214-2210.svg)
 
 <!--
 ```json
 {
-  "status": "Training at the gym for the next badge",
+  "status": "Using Quick Attack on a deadline",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "19°C",
+    "temperature": "23°C",
     "condition": "Cloudy "
   },
   "github": {
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-14 07:00 IST"
+  "updated": "2026-12-14 22:10 IST"
 }
 ```
 -->
