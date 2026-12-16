@@ -1,12 +1,12 @@
-![Live status](assets/status-20261216-1222.svg)
+![Live status](assets/status-20261217-0004.svg)
 
 <!--
 ```json
 {
-  "status": "Healing up at the Pokémon Center",
+  "status": "Gengar hours: coding in the dark",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "27°C",
+    "temperature": "21°C",
     "condition": "Smoky haze"
   },
   "github": {
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-16 12:22 IST"
+  "updated": "2026-12-17 00:04 IST"
 }
 ```
 -->
