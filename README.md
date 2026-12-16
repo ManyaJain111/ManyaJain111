@@ -1,13 +1,13 @@
-![Live status](assets/status-20261215-1906.svg)
+![Live status](assets/status-20261216-1222.svg)
 
 <!--
 ```json
 {
-  "status": "A wild bug appeared!",
+  "status": "Healing up at the Pokémon Center",
   "weather": {
     "location": "Hyderabad",
     "temperature": "27°C",
-    "condition": "Partly Cloudy "
+    "condition": "Smoky haze"
   },
   "github": {
     "top_languages": [
@@ -22,7 +22,7 @@
     "last_commit_message": "test: check the share password keeps its spaces",
     "current_streak": 0,
     "longest_streak": 12,
-    "commits_last_7_days": 3,
+    "commits_last_7_days": 2,
     "open_issues": 21,
     "open_prs": 18,
     "total_repos": 25,
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-15 19:06 IST"
+  "updated": "2026-12-16 12:22 IST"
 }
 ```
 -->
