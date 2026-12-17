@@ -1,13 +1,13 @@
-![Live status](assets/status-20261217-2016.svg)
+![Live status](assets/status-20261218-0142.svg)
 
 <!--
 ```json
 {
-  "status": "Using Quick Attack on a deadline",
+  "status": "Gengar hours: coding in the dark",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "25°C",
-    "condition": "Smoky haze"
+    "temperature": "21°C",
+    "condition": "Cloudy "
   },
   "github": {
     "top_languages": [
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-17 20:16 IST"
+  "updated": "2026-12-18 01:42 IST"
 }
 ```
 -->
