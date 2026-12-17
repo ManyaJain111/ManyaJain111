@@ -1,13 +1,13 @@
-![Live status](assets/status-20261217-1326.svg)
+![Live status](assets/status-20261217-2016.svg)
 
 <!--
 ```json
 {
-  "status": "Healing up at the Pokémon Center",
+  "status": "Using Quick Attack on a deadline",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "29°C",
-    "condition": "Overcast "
+    "temperature": "25°C",
+    "condition": "Smoky haze"
   },
   "github": {
     "top_languages": [
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-17 13:26 IST"
+  "updated": "2026-12-17 20:16 IST"
 }
 ```
 -->
