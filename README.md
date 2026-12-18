@@ -1,12 +1,12 @@
-![Live status](assets/status-20261218-2003.svg)
+![Live status](assets/status-20261219-0145.svg)
 
 <!--
 ```json
 {
-  "status": "Using Quick Attack on a deadline",
+  "status": "Gengar hours: coding in the dark",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "26°C",
+    "temperature": "22°C",
     "condition": "Overcast "
   },
   "github": {
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-18 20:03 IST"
+  "updated": "2026-12-19 01:45 IST"
 }
 ```
 -->
