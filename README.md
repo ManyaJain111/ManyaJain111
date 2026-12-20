@@ -1,4 +1,4 @@
-![Live status](assets/status-20261220-0223.svg)
+![Live status](assets/status-20261220-0549.svg)
 
 <!--
 ```json
@@ -6,7 +6,7 @@
   "status": "Snorlax is blocking the path",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "19°C",
+    "temperature": "17°C",
     "condition": "Smoky haze"
   },
   "github": {
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-20 02:23 IST"
+  "updated": "2026-12-20 05:49 IST"
 }
 ```
 -->
