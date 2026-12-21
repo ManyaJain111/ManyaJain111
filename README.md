@@ -1,12 +1,12 @@
-![Live status](assets/status-20261221-0429.svg)
+![Live status](assets/status-20261221-0853.svg)
 
 <!--
 ```json
 {
-  "status": "Snorlax is blocking the path",
+  "status": "Training at the gym for the next badge",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "17°C",
+    "temperature": "21°C",
     "condition": "Smoky haze"
   },
   "github": {
@@ -22,7 +22,7 @@
     "last_commit_message": "test: check the share password keeps its spaces",
     "current_streak": 0,
     "longest_streak": 12,
-    "commits_last_7_days": 1,
+    "commits_last_7_days": 0,
     "open_issues": 21,
     "open_prs": 18,
     "total_repos": 25,
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-21 04:29 IST"
+  "updated": "2026-12-21 08:53 IST"
 }
 ```
 -->
