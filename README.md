@@ -1,9 +1,9 @@
-![Live status](assets/status-20261222-0208.svg)
+![Live status](assets/status-20261222-0827.svg)
 
 <!--
 ```json
 {
-  "status": "Snorlax is blocking the path",
+  "status": "Training at the gym for the next badge",
   "weather": {
     "location": "Hyderabad",
     "temperature": "19°C",
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-22 02:08 IST"
+  "updated": "2026-12-22 08:27 IST"
 }
 ```
 -->
