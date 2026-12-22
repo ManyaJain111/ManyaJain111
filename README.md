@@ -1,13 +1,13 @@
-![Live status](assets/status-20261222-1626.svg)
+![Live status](assets/status-20261223-0004.svg)
 
 <!--
 ```json
 {
-  "status": "A wild bug appeared!",
+  "status": "Gengar hours: coding in the dark",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "29°C",
-    "condition": "Cloudy "
+    "temperature": "19°C",
+    "condition": "Smoky haze"
   },
   "github": {
     "top_languages": [
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-22 16:26 IST"
+  "updated": "2026-12-23 00:04 IST"
 }
 ```
 -->
