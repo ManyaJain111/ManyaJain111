@@ -1,13 +1,13 @@
-![Live status](assets/status-20261223-0004.svg)
+![Live status](assets/status-20261223-0535.svg)
 
 <!--
 ```json
 {
-  "status": "Gengar hours: coding in the dark",
+  "status": "Snorlax is blocking the path",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "19°C",
-    "condition": "Smoky haze"
+    "temperature": "18°C",
+    "condition": "Mist"
   },
   "github": {
     "top_languages": [
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-23 00:04 IST"
+  "updated": "2026-12-23 05:35 IST"
 }
 ```
 -->
