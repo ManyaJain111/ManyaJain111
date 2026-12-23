@@ -1,13 +1,13 @@
-![Live status](assets/status-20261223-0535.svg)
+![Live status](assets/status-20261223-1337.svg)
 
 <!--
 ```json
 {
-  "status": "Snorlax is blocking the path",
+  "status": "Healing up at the Pokémon Center",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "18°C",
-    "condition": "Mist"
+    "temperature": "28°C",
+    "condition": "Cloudy "
   },
   "github": {
     "top_languages": [
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-23 05:35 IST"
+  "updated": "2026-12-23 13:37 IST"
 }
 ```
 -->
