@@ -1,13 +1,13 @@
-![Live status](assets/status-20261224-1830.svg)
+![Live status](assets/status-20261225-0114.svg)
 
 <!--
 ```json
 {
-  "status": "A wild bug appeared!",
+  "status": "Gengar hours: coding in the dark",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "26°C",
-    "condition": "Sunny"
+    "temperature": "18°C",
+    "condition": "Smoky haze"
   },
   "github": {
     "top_languages": [
@@ -20,7 +20,7 @@
     "latest_active_repo": "PictoPy",
     "last_commit": "2026-12-13T09:27:20Z",
     "last_commit_message": "test: check the share password keeps its spaces",
-    "current_streak": 1,
+    "current_streak": 0,
     "longest_streak": 12,
     "commits_last_7_days": 0,
     "open_issues": 22,
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-24 18:30 IST"
+  "updated": "2026-12-25 01:14 IST"
 }
 ```
 -->
