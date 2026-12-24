@@ -1,9 +1,9 @@
-![Live status](assets/status-20261225-0114.svg)
+![Live status](assets/status-20261225-0521.svg)
 
 <!--
 ```json
 {
-  "status": "Gengar hours: coding in the dark",
+  "status": "Snorlax is blocking the path",
   "weather": {
     "location": "Hyderabad",
     "temperature": "18°C",
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-25 01:14 IST"
+  "updated": "2026-12-25 05:21 IST"
 }
 ```
 -->
