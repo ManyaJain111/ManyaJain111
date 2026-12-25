@@ -1,13 +1,13 @@
-![Live status](assets/status-20261225-0930.svg)
+![Live status](assets/status-20261225-1652.svg)
 
 <!--
 ```json
 {
-  "status": "Pikachu used Thunderbolt on the backlog",
+  "status": "A wild bug appeared!",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "20°C",
-    "condition": "Smoky haze"
+    "temperature": "27°C",
+    "condition": "Partly Cloudy "
   },
   "github": {
     "top_languages": [
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-25 09:30 IST"
+  "updated": "2026-12-25 16:52 IST"
 }
 ```
 -->
