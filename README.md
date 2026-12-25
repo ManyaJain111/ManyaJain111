@@ -1,13 +1,13 @@
-![Live status](assets/status-20261225-1652.svg)
+![Live status](assets/status-20261225-2339.svg)
 
 <!--
 ```json
 {
-  "status": "A wild bug appeared!",
+  "status": "Using Quick Attack on a deadline",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "27°C",
-    "condition": "Partly Cloudy "
+    "temperature": "18°C",
+    "condition": "Smoky haze"
   },
   "github": {
     "top_languages": [
@@ -18,8 +18,8 @@
       "C++"
     ],
     "latest_active_repo": "PictoPy",
-    "last_commit": "2026-12-13T09:27:20Z",
-    "last_commit_message": "test: check the share password keeps its spaces",
+    "last_commit": "2026-12-24T12:18:10Z",
+    "last_commit_message": "fix: make interrupted import recovery safe and complete",
     "current_streak": 0,
     "longest_streak": 12,
     "commits_last_7_days": 0,
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-25 16:52 IST"
+  "updated": "2026-12-25 23:39 IST"
 }
 ```
 -->
