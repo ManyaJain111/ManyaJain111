@@ -1,13 +1,13 @@
-![Live status](assets/status-20261226-1619.svg)
+![Live status](assets/status-20261226-2241.svg)
 
 <!--
 ```json
 {
-  "status": "A wild bug appeared!",
+  "status": "Using Quick Attack on a deadline",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "28°C",
-    "condition": "Cloudy "
+    "temperature": "21°C",
+    "condition": "Smoky haze"
   },
   "github": {
     "top_languages": [
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-26 16:19 IST"
+  "updated": "2026-12-26 22:41 IST"
 }
 ```
 -->
