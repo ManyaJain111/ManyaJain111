@@ -1,13 +1,13 @@
-![Live status](assets/status-20261226-0508.svg)
+![Live status](assets/status-20261226-0929.svg)
 
 <!--
 ```json
 {
-  "status": "Snorlax is blocking the path",
+  "status": "Pikachu used Thunderbolt on the backlog",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "16°C",
-    "condition": "Smoky haze"
+    "temperature": "22°C",
+    "condition": "Cloudy "
   },
   "github": {
     "top_languages": [
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-26 05:08 IST"
+  "updated": "2026-12-26 09:29 IST"
 }
 ```
 -->
