@@ -1,13 +1,13 @@
-![Live status](assets/status-20261228-0722.svg)
+![Live status](assets/status-20261228-1437.svg)
 
 <!--
 ```json
 {
-  "status": "Training at the gym for the next badge",
+  "status": "Healing up at the Pokémon Center",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "18°C",
-    "condition": "Clear "
+    "temperature": "28°C",
+    "condition": "Sunny"
   },
   "github": {
     "top_languages": [
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-28 07:22 IST"
+  "updated": "2026-12-28 14:37 IST"
 }
 ```
 -->
