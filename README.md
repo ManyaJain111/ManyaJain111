@@ -1,13 +1,13 @@
-![Live status](assets/status-20261229-0159.svg)
+![Live status](assets/status-20261229-0935.svg)
 
 <!--
 ```json
 {
-  "status": "Gengar hours: coding in the dark",
+  "status": "Pikachu used Thunderbolt on the backlog",
   "weather": {
     "location": "Hyderabad",
     "temperature": "20°C",
-    "condition": "Clear "
+    "condition": "Sunny"
   },
   "github": {
     "top_languages": [
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-29 01:59 IST"
+  "updated": "2026-12-29 09:35 IST"
 }
 ```
 -->
