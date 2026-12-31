@@ -1,12 +1,12 @@
-![Live status](assets/status-20261231-0024.svg)
+![Live status](assets/status-20261231-0616.svg)
 
 <!--
 ```json
 {
-  "status": "Gengar hours: coding in the dark",
+  "status": "Training at the gym for the next badge",
   "weather": {
     "location": "Hyderabad",
-    "temperature": "22°C",
+    "temperature": "20°C",
     "condition": "Clear "
   },
   "github": {
@@ -32,7 +32,7 @@
       "stars": 1
     }
   },
-  "updated": "2026-12-31 00:24 IST"
+  "updated": "2026-12-31 06:16 IST"
 }
 ```
 -->
